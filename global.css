@@ -1,0 +1,44 @@
+@media(max-width:698px){
+    header h1{
+        display: none;
+    }
+
+ 
+    header .button{
+      display:none;
+    }
+
+    .endereço{
+         
+        margin-top: 310px;
+        height: 20%;
+     
+      
+    }
+    .logo{
+        display: none;
+    }
+    
+
+ 
+}
+
+@media(min-width:1024px){
+    main{
+        display: grid;
+        grid-template-columns: repeat(2,1fr);
+       
+    }
+    main .parte1{
+        width:100%;
+      
+    }
+    main .parte2{
+        width:100%;
+        background: #f8ab7898;
+      
+    }
+    .logomobile{
+        display: none;
+    }
+}
